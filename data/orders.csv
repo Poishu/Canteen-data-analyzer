@@ -1,0 +1,16 @@
+id,product,category,price,quantity,day
+1,Sandwich,Food,15,2,Monday
+2,Coffee,Drink,5,1,Monday
+3,Juice,Drink,7,3,Tuesday
+4,Sandwich,Food,15,1,Tuesday
+5,Cake,Dessert,10,2,Wednesday
+6,Tea,Drink,4,2,Wednesday
+7,Burger,Food,25,1,Thursday
+8,Water,Drink,3,5,Thursday
+9,Cake,Dessert,10,1,Friday
+10,Sandwich,Food,15,3,Friday
+11,Coffee,Drink,5,2,Saturday
+12,Juice,Drink,7,1,Saturday
+13,Burger,Food,25,2,Sunday
+14,Water,Drink,3,2,Sunday
+15,Tea,Drink,4,1,Sunday

@@ -1,0 +1,6 @@
+=== Canteen Sales Report ===
+Orders loaded: 15
+
+Total revenue: 271.00
+Best product: Sandwich (90.00 revenue)
+Best day: Sunday (60.00 revenue)
