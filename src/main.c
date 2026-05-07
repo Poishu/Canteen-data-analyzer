@@ -16,7 +16,7 @@ int main(void) {
     Order orders[MAX_ORDERS];
     int count = 0;
 
-    FILE *f = fopen("data/orders.csv", "r");
+    FILE *f = fopen("../data/orders.csv", "r");
     if (f == NULL) {
         printf("Error: cannot open data/orders.csv\n");
         return 1;
@@ -91,7 +91,7 @@ int main(void) {
     }
 
     // Write report
-    FILE *r = fopen("report/report.txt", "w");
+    FILE *r = fopen("../report/report.txt", "w");
     if (r == NULL) {
         printf("Error: cannot open report/report.txt\n");
         return 1;

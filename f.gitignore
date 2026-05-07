@@ -1,0 +1,9 @@
+# Executables
+*.exe
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.o
+*.out
